@@ -1,3 +1,4 @@
+### Maschine
 * `CONTROL`: Modifier key.
 * `STEP`: TBD. Second modifier?
 * `BROWSE`: Opens browser.
