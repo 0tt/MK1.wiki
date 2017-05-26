@@ -1,1 +1,1 @@
-Clip launcher.
+Clip launcher. 4x4 grid scrollable by pages or alternatively steps with the cursor keys.
