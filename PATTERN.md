@@ -1,5 +1,8 @@
 Clip editor that behaves like a step sequencer.
 
+# `DUPLICATE`
+Duplicates and launches selected clip.
+
 # `PATTERN`
 Pads light up from 1-16 as the cursor scrolls by.
 
