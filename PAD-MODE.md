@@ -1,0 +1,1 @@
+Play drum machine chains. `CONTROL` + `PAD MODE`: Play notes on a scale.
